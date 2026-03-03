@@ -48,6 +48,8 @@ from prometheus_fastapi_instrumentator import Instrumentator
 from middleware.access_log import AccessLogMiddleware
 from routers.access_stats_router import create as create_access_stats_router
 from versioning import (
+import utils.transport
+import utils.session
     versions,
     add_version_to_openapi,
     add_deprecation_and_sunset_middleware,
